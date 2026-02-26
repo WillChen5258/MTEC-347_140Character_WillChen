@@ -1,0 +1,1 @@
+{var d,r,t,f;d=Impulse.kr(2);r=TRand.kr(2,50,d);t=Dust.kr(r);f=TRand.kr(100,8e3,t);Out.ar(0,(Pulse.ar(f)*Decay.kr(t,0.02)*10).dup(2))}.play;
